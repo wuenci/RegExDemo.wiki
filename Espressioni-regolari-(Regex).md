@@ -1,6 +1,3 @@
-Espressioni regolari (Regex)
-============================
-
 La sintassi
 -------------
 Un’espressione regolare `e un’espressione costruita secondo una sintassi predeﬁnita chiamato "pattern"  che permette di descrivere un insieme di stringhe.
