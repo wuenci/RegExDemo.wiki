@@ -102,7 +102,3 @@ Un breve esempio come usare le espressioni regolari in C#
         }
     }
 ```
-
-##Source:
-Github: https://github.com/wuenci/RegExDemo   
-VSTS: https://nc-training.visualstudio.com/RegExTutorial
